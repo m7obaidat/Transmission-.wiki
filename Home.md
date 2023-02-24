@@ -1,6 +1,6 @@
  # Hi My name is Mohammad Obeidat, here you will find the Write Up for Transmission Challenge in JUST CTF v4 competition, that's held in Jordan University of Science and Technology, this competition has 7 categories (OSINT, Machines, Misc, Cryptography, Reverse Engineering, Digital Forensics, and Web) 
 
-#now let's go to write the solution of Transmission Challenge, in these screenshot, we notice Bluetooth transmission data, so we filter L2CAP protocol to pickup data so write **btl2cap** 
+# now let's go to write the solution of Transmission Challenge, in these screenshot, we notice Bluetooth transmission data, so we filter L2CAP protocol to pickup data so write **btl2cap** 
 ![My Write Up 01](https://user-images.githubusercontent.com/126258660/221191782-efaebda5-1540-43fe-9e91-66e96ac57459.png)
 ![My Write Up 02 ](https://user-images.githubusercontent.com/126258660/221193171-6f27266f-7b84-4c3e-b22b-31fb4dc4b082.png)
 ![Writeup 04](https://user-images.githubusercontent.com/126258660/221206261-b08e01e5-6b1c-478a-9205-1aa814886472.png)
